@@ -1,0 +1,47 @@
+# Security
+.env
+.env.*
+*.pem
+*.crt
+*.key
+*.secret
+*.token
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# FastAPI Docs
+openapi.json
+redoc-static.html
+swagger-ui/
+
+# Virtual Environments
+venv/
+.venv/
+ENV/
+env/
+.conda/
+
+# Testing & Coverage
+*.db
+*.sqlite3
+test.sqlite3
+.pytest_cache/
+.coverage*
+coverage.xml
+htmlcov/
+
+# Logs
+*.log
+app.log
+uvicorn.log
+debug.log
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
