@@ -14,7 +14,7 @@ class BlogRepository:
         return db.query(models.Blogs).all()
 
     def get_by_id(self, db: Session, blog_id: int):
-        return db.query(models.Blogs).filter(models.Blogs.id == blog_id).first()
+        return db.query(models.Blogs).filter(models.Blogs.id_blog == blog_id).first()
 
     def delete(self, db: Session, blog_id: int):
         blog = self.get_by_id(db, blog_id)
