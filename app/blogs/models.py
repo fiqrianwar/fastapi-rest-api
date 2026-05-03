@@ -1,5 +1,5 @@
 from sqlalchemy import Column, Integer, String, Text
-from .db import Base
+from ..db import Base
 
 class Blogs(Base):
     __tablename__ = "blogs"

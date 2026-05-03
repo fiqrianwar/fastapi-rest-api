@@ -1,6 +1,6 @@
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
-from .db import SessionLocal
+from ..db import SessionLocal
 from . import schemas
 from .service import BlogService
 
